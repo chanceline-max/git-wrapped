@@ -4,6 +4,7 @@
 
 [English](./README.md) | [简体中文](./README_ZH.md)
 
+[![CI](https://github.com/chanceline-max/git-wrapped/actions/workflows/ci.yml/badge.svg)](https://github.com/chanceline-max/git-wrapped/actions/workflows/ci.yml)
 ![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue)
 ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Offline](https://img.shields.io/badge/privacy-100%25%20offline-purple)
@@ -24,6 +25,20 @@
 
 ## 快速开始
 
+在任意本地 Git 仓库中直接运行，无需克隆：
+
+```bash
+# macOS / Linux
+curl -fsSLo git_wrapped.py https://raw.githubusercontent.com/chanceline-max/git-wrapped/main/git_wrapped.py && python3 git_wrapped.py --year 2026
+```
+
+```powershell
+# Windows PowerShell
+curl.exe -fsSLo git_wrapped.py https://raw.githubusercontent.com/chanceline-max/git-wrapped/main/git_wrapped.py; if ($LASTEXITCODE -eq 0) { python git_wrapped.py --year 2026 }
+```
+
+也可以克隆仓库：
+
 ```bash
 git clone https://github.com/chanceline-max/git-wrapped.git
 cd git-wrapped
@@ -39,6 +54,14 @@ python3 git_wrapped.py /path/to/repo --author "你的名字"
 ```
 
 用浏览器打开生成的 `git-wrapped-2026.html` 即可查看或截图分享。
+
+## 本地验证
+
+```bash
+python test_git_wrapped.py
+```
+
+标准库测试套件覆盖 Git 历史解析、年份筛选、连续提交天数、人格分类、HTML 转义、空报告和 CLI 参数。
 
 ## 开源协议
 

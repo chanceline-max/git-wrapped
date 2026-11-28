@@ -4,6 +4,7 @@
 
 [English](./README.md) | [简体中文](./README_ZH.md)
 
+[![CI](https://github.com/chanceline-max/git-wrapped/actions/workflows/ci.yml/badge.svg)](https://github.com/chanceline-max/git-wrapped/actions/workflows/ci.yml)
 ![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue)
 ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![Offline](https://img.shields.io/badge/privacy-100%25%20offline-purple)
@@ -24,6 +25,20 @@ Most "Year in Code" sites require GitHub OAuth and miss your private or work rep
 
 ## Quick Start
 
+Run directly from any local Git repository—no clone required:
+
+```bash
+# macOS / Linux
+curl -fsSLo git_wrapped.py https://raw.githubusercontent.com/chanceline-max/git-wrapped/main/git_wrapped.py && python3 git_wrapped.py --year 2026
+```
+
+```powershell
+# Windows PowerShell
+curl.exe -fsSLo git_wrapped.py https://raw.githubusercontent.com/chanceline-max/git-wrapped/main/git_wrapped.py; if ($LASTEXITCODE -eq 0) { python git_wrapped.py --year 2026 }
+```
+
+Or clone the repository:
+
 ```bash
 git clone https://github.com/chanceline-max/git-wrapped.git
 cd git-wrapped
@@ -39,6 +54,14 @@ python3 git_wrapped.py /path/to/repo --author "Your Name"
 ```
 
 Open the generated `git-wrapped-2026.html` in any browser (or press `Cmd/Ctrl + P` to save as PDF).
+
+## Local verification
+
+```bash
+python test_git_wrapped.py
+```
+
+The standard-library test suite covers Git history parsing, year filtering, streaks, personas, HTML escaping, empty reports, and CLI options.
 
 ## License
 
