@@ -49,7 +49,10 @@ def parse_repo(repo, year, author=None):
             if len(parts) < 4:
                 cur = None
                 continue
-            dt = datetime.datetime.fromisoformat(parts[2])
+            date_value = parts[2]
+            if date_value.endswith("Z"):
+                date_value = date_value[:-1] + "+00:00"
+            dt = datetime.datetime.fromisoformat(date_value)
             cur = {
                 "hash": parts[0],
                 "author": parts[1],
