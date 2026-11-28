@@ -1,0 +1,45 @@
+# git-wrapped
+
+**Turn any local Git repository into a gorgeous, shareable Year-in-Code HTML report in 1 second. Zero dependencies. 100% offline.**
+
+[English](./README.md) | [简体中文](./README_ZH.md)
+
+![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue)
+![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
+![Offline](https://img.shields.io/badge/privacy-100%25%20offline-purple)
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+![git-wrapped 2026 annual report preview](./assets/preview.png)
+
+## Why git-wrapped?
+
+Most "Year in Code" sites require GitHub OAuth and miss your private or work repositories. **git-wrapped** is a single zero-dependency Python script that analyzes your local `git log` offline and outputs a screenshot-ready dark-mode HTML dashboard.
+
+## Features
+
+- **Developer Archetype**: Automatically classifies your coding rhythm (Night Owl Architect, Weekend Warrior, Early Bird Builder, or Steady Shipper).
+- **Rich Metrics**: Total commits, lines added/deleted, active days, longest coding streak, and Friday 5PM+ commits.
+- **Visual Charts**: Monthly momentum bar chart + 24-hour coding clock + top file types, hotspots, and contributors.
+- **100% Private**: Runs completely offline using only the Python standard library.
+
+## Quick Start
+
+```bash
+git clone https://github.com/chanceline-max/git-wrapped.git
+cd git-wrapped
+
+# Analyze any local repository
+python3 git_wrapped.py /path/to/repo --year 2026 -o wrapped.html
+
+# Or run the script from inside a repository
+python3 /path/to/git-wrapped/git_wrapped.py --year 2026 -o wrapped.html
+
+# Optional author filter
+python3 git_wrapped.py /path/to/repo --author "Your Name"
+```
+
+Open the generated `git-wrapped-2026.html` in any browser (or press `Cmd/Ctrl + P` to save as PDF).
+
+## License
+
+[MIT](./LICENSE)
