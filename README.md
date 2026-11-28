@@ -9,7 +9,7 @@
 ![Offline](https://img.shields.io/badge/privacy-100%25%20offline-purple)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-![git-wrapped 2026 annual report preview](./assets/preview.png)
+![git-wrapped 2026 annual report preview with 66 demo commits](./assets/preview.png)
 
 ## Why git-wrapped?
 
@@ -43,3 +43,7 @@ Open the generated `git-wrapped-2026.html` in any browser (or press `Cmd/Ctrl + 
 ## License
 
 [MIT](./LICENSE)
+
+## Related Projects
+
+- [TokenTrim](https://github.com/chanceline-max/tokentrim) — Redact secrets, compress noisy logs, and pack files into clean LLM prompts, fully offline.

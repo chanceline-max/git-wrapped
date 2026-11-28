@@ -9,7 +9,7 @@
 ![Offline](https://img.shields.io/badge/privacy-100%25%20offline-purple)
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-![git-wrapped 2026 年度编程报告预览](./assets/preview.png)
+![git-wrapped 2026 年度编程报告预览，包含 66 条演示提交](./assets/preview.png)
 
 ## 为什么做 git-wrapped？
 
@@ -43,3 +43,7 @@ python3 git_wrapped.py /path/to/repo --author "你的名字"
 ## 开源协议
 
 [MIT](./LICENSE)
+
+## 相关项目
+
+- [TokenTrim](https://github.com/chanceline-max/tokentrim)——完全离线地脱敏敏感信息、压缩杂乱日志，并将文件打包成干净的大模型提示词。
